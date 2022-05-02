@@ -1,1 +1,5 @@
-Run 'create-database.sql'
+Run database script:
+
+```
+psql create-database.sql
+```
