@@ -12,4 +12,4 @@ PASSWORD =
 HOST = 
 PORT = 
 ```
-As we deploy and update, these will change, be more explicit, and/or will not 
+As we deploy and update, these will change, be more explicit, and/or will not be stated explicitly for security.
