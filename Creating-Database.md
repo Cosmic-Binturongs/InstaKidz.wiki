@@ -1,5 +1,5 @@
 Run database script:
 
 ```
-psql create-database.sql
+psql -f create-database.sql
 ```
