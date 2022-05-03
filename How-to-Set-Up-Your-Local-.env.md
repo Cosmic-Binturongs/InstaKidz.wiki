@@ -7,9 +7,10 @@ Use ```touch .env``` to create the file
 
 ## Contents and Format
 ```
-USER = 
-PASSWORD = 
-HOST = 
-PORT = 
+SECRET_KEY=
+DB_USER='slothstagram_admin'
+DB_PASSWORD=
+DB_HOST='localhost'
+DB_PORT=5432
 ```
-As we deploy and update, these will change, be more explicit, and/or will not be stated explicitly for security.
+As we deploy and update, these will change, be more explicit, and/or will not be stated explicitly for security. Keys and password in private project communications.
