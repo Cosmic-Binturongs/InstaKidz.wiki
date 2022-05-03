@@ -17,8 +17,11 @@ _In Progress_
 Hex Codes:
 
 Red border: CC0000
+
 Yellow text: FFCD32
+
 Logo Blue: 28277D
+
 Logo Linear Gradient: (Yellow - F9F501), (Orange - DD6D02)
 
 ### Figma Design File
