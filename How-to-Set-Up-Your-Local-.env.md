@@ -1,7 +1,7 @@
 # Setting up the local .env
 
 ## Where to set up the .env
-In the main project directory
+In the main back-end directory
 Use ```touch .env``` to create the file
 
 
