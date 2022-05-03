@@ -1,4 +1,4 @@
-# Here we outline how our components are built and how to use them. Include props to be passed, states included, and any notable features or functions within the component. If you can write a bit about how the component should live within the app, and things that will break the component. 
+### Here we outline how our components are built and how to use them. Include props to be passed, states included, and any notable features or functions within the component. If you can write a bit about how the component should live within the app, and things that will break the component. 
 
 # Button!
 This is a button. It's job is to be clicked. Button is built to be extremely generic. It takes three prop arguments -- onClick, Title, and className. 
