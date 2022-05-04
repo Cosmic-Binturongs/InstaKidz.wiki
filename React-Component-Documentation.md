@@ -13,7 +13,7 @@ Here are all the possible states for buttons
 - Log Out: Logs the user out and returns the user back to the Access Component 
 - Logo: Will not appear as a button but will return the user back to the Timeline Component that renders all users' posts 
 
-#Navbar
+# Navbar
 The Navbar has only two stories (states), 'Login/SignUp Access' and 'Access Accepted'. The 'Login/SignUp Access' Navbar has one button, check 'Buttons!' section for detail. The Navbar 'Access Accepted' state has four total buttons, 3 conventional buttons and 1 logo button, check 'Buttons!' section for detail.
 
 #Post
