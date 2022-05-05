@@ -10,7 +10,7 @@ npx sb init
 npm run storybook
 ```
 
-### This section outlines the advantages, usages and potholes of storybook.
+## This section outlines the advantages, usages and potholes of storybook.
 
 Stories -- A story captures the rendered state of a UI component. Developers write multiple stories per component that describe all the “interesting” states a component can support. The stories are written in Component Story Format (CSF)--an ES6 modules-based standard--for writing component examples. 
 
