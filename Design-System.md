@@ -12,19 +12,5 @@ Instead of Club Penguin, Miniclip, or Neopets, what if we had been playing Insta
 
 ### Brand Guide
 
-_In Progress_
-
-Hex Codes:
-
-Red border: CC0000
-
-Yellow text: FFCD32
-
-Logo Blue: 28277D
-
-Logo Linear Gradient: (Yellow - F9F501), (Orange - DD6D02)
-
-### Figma Design File
-
-[Here is our Figma design file](https://www.figma.com/file/KgY8xYsWkGud1nNcKWG2I0/Instagram-Kids?node-id=0%3A1), the source of truth for our UI design. Let Scott know if you need edit access!
+Please refer to our [Figma design file](https://www.figma.com/file/KgY8xYsWkGud1nNcKWG2I0/Instagram-Kids?node-id=0%3A1), the source of truth for CSS styling. Let Scott know if you need edit access!
 
