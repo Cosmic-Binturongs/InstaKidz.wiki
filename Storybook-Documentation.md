@@ -4,6 +4,8 @@
 ```
 npx sb init
 ```
+
+## Run Storybook
 ```
 npm run storybook
 ```
