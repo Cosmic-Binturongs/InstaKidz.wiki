@@ -1,7 +1,0 @@
-CORS:
-```python
-CSRF_COOKIE_HTTPONLY = False
-CORS_ALLOW_CREDENTIALS = True
-CSRF_TRUSTED_ORIGINS = ['http://localhost:8080']
-```
-
